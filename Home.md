@@ -1,0 +1,10 @@
+Bienvenu sur le Wiki de dévelopement du moteur de jeu CyberCity.
+
+Ici vous y trouverez (éventuellement) différentes information pertinentes à ... faire votre jeu sur la base du moteur CyberCity.
+
+Quelques sections rapides:
+- Prérequis & Installation
+- Objectifs de développement
+- Projets basés sur CyberCity
+- Historique de développement
+
