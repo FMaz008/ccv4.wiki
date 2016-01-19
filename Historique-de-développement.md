@@ -2,7 +2,7 @@
 
 # Cybercity V1
 
-Cybercity fut à l'origine basé sur le moteur de jeu Talesta. La modification fut faite pas Bato et une autre personne dont le pseudonyme m'échappe. Le jeu fut fermé pendant un an. FMaz était uniquement joueur sous le nom de Sybler.
+Cybercity fut à l'origine basé sur le moteur de jeu [Talesta](http://www.talesta.free.fr/). La modification fut faite pas Bato et une autre personne dont le pseudonyme m'échappe. Le jeu fut fermé pendant un an. FMaz était uniquement joueur sous le nom de Sybler.
 
 Puis un membre du nom de Xes relanca le jeu. FMaz tomba sur le nouveau relancement et se joint à l'équipe en tant que développeur.
 
