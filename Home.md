@@ -4,7 +4,7 @@ Ici vous y trouverez (éventuellement) différentes information pertinentes à .
 
 Quelques sections rapides:
 - [Prérequis & Installation](https://github.com/FMaz008/ccv4/wiki/Pr%C3%A9requis-&-Installation)
-- Objectifs de développement
+- [Objectifs de développement](https://github.com/FMaz008/ccv4/wiki/Objectifs-de-d%C3%A9veloppement)
 - Projets basés sur CyberCity
 - Historique de développement
 
