@@ -5,4 +5,4 @@ Prérequis:
 Le code devrait être fonctionnel autant sur Linux que Windows.
 
 
-Pour l'installation initiale du moteur de jeu, veuillez consulter le fichier /README.md
+Pour l'installation initiale du moteur de jeu, veuillez consulter le fichier [/README.md](https://github.com/FMaz008/ccv4/blob/master/README.md)
